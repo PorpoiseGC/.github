@@ -1,0 +1,22 @@
+name: Something does not work
+description: A fault in a program, a tool or a guide
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw. A photo of the screen helps.
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options: [A real GameCube, A Wii, The Dolphin emulator, A website, Somewhere else]
+    validations:
+      required: true
+  - type: input
+    id: console
+    attributes:
+      label: Your setup
+      description: "Console model, how you start homebrew, and SD adapter. Example: DOL-001, PicoLoader, SD2SP2"

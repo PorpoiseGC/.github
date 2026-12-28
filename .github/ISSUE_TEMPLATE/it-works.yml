@@ -1,0 +1,21 @@
+name: It works on my console
+description: Tell us what you ran and on what. These reports are very useful
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What did you run?
+      description: The name and version
+    validations:
+      required: true
+  - type: input
+    id: console
+    attributes:
+      label: On what?
+      description: "Example: DOL-101 (PAL), PicoBoot, SD card in Slot B, a CRT over composite"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything odd?
