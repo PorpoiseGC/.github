@@ -7,19 +7,45 @@
 
 The GameCube came out in 2001, and people are still making new things for it. We want more people to find out that they can too.
 
-| I want to | Project | State |
-|---|---|---|
-| run my own software on a GameCube | [gamecube.guide](https://github.com/PorpoiseGC/gamecube.guide): a guide, a handbook, and a page that prepares your SD card | Early |
-| take a GameCube apart without a screwdriver | [Cubeaway](https://github.com/PorpoiseGC/cubeaway): a 3D console, in your browser and on the console itself | Early |
-| make a game | [Porpoise](https://github.com/PorpoiseGC/framework): a small framework in Rust. The game changes while it runs | Early preview |
-| learn from finished games | [porpoise-samples](https://github.com/PorpoiseGC/porpoise-samples): from a spinning cube to a pinball table | Early preview |
-| test a program written in C | [gcdev](https://github.com/PorpoiseGC/gcdev): plays your program from a script and shows what happened | Early preview |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/PorpoiseGC/gamecube.guide"><img src="cards/gamecube.guide.png" width="100%" alt="gamecube.guide"></a>
+<h3><a href="https://github.com/PorpoiseGC/gamecube.guide">Run your own software on a GameCube</a></h3>
+<p>A guide, a handbook, and a page that prepares your SD card.<br><sub>gamecube.guide · Early</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/PorpoiseGC/cubeaway"><img src="cards/cubeaway.png" width="100%" alt="Cubeaway"></a>
+<h3><a href="https://github.com/PorpoiseGC/cubeaway">Take a GameCube apart without a screwdriver</a></h3>
+<p>A 3D console, in your browser and on the console itself.<br><sub>Cubeaway · Early</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/PorpoiseGC/framework"><img src="cards/framework.png" width="100%" alt="Porpoise"></a>
+<h3><a href="https://github.com/PorpoiseGC/framework">Make a game</a></h3>
+<p>A small framework in Rust. The game changes while it runs.<br><sub>Porpoise · Early preview</sub></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/PorpoiseGC/porpoise-samples"><img src="cards/porpoise-samples.png" width="100%" alt="Porpoise samples"></a>
+<h3><a href="https://github.com/PorpoiseGC/porpoise-samples">Learn from finished games</a></h3>
+<p>From a spinning cube to a pinball table.<br><sub>Porpoise samples · Early preview</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/PorpoiseGC/gcdev"><img src="cards/gcdev.png" width="100%" alt="gcdev"></a>
+<h3><a href="https://github.com/PorpoiseGC/gcdev">Test a program written in C</a></h3>
+<p>Plays your program from a script and shows what happened.<br><sub>gcdev · Early preview</sub></p>
+</td>
+<td width="50%" valign="middle">
+<h3>Take part</h3>
+<p>You do not need to know how a GameCube works. Try something and tell us where you got stuck. Reports from real consoles are especially useful.</p>
+</td>
+</tr>
+</table>
 
 A porpoise is a relative of the dolphin: smaller, and a bit shy.
-
-## Take part
-
-You do not need to know how a GameCube works. Try something and tell us where you got stuck. Reports from real consoles are especially useful.
 
 ## Two things to know
 
