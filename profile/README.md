@@ -11,8 +11,9 @@ The GameCube came out in 2001, and people are still making new things for it. We
 |---|---|---|
 | run my own software on a GameCube | [gamecube.guide](https://github.com/PorpoiseGC/gamecube.guide): a guide, a handbook, and a page that prepares your SD card | Early |
 | take a GameCube apart without a screwdriver | [Cubeaway](https://github.com/PorpoiseGC/cubeaway): a 3D console, in your browser and on the console itself | Early |
-
-More is on the way.
+| make a game | [Porpoise](https://github.com/PorpoiseGC/framework): a small framework in Rust. The game changes while it runs | Early preview |
+| learn from finished games | [porpoise-samples](https://github.com/PorpoiseGC/porpoise-samples): from a spinning cube to a pinball table | Early preview |
+| test a program written in C | [gcdev](https://github.com/PorpoiseGC/gcdev): plays your program from a script and shows what happened | Early preview |
 
 A porpoise is a relative of the dolphin: smaller, and a bit shy.
 
